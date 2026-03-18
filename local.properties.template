@@ -1,0 +1,6 @@
+# API Key Configuration
+# This file is listed in .gitignore — NEVER commit it to version control.
+# Copy this file and rename it to local.properties, then fill in your key.
+
+# Get your free API key at: https://openweathermap.org/api
+OPENWEATHER_API_KEY=your_api_key_here
